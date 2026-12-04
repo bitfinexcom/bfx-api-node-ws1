@@ -1,6 +1,6 @@
 {
   "name": "bfx-api-node-ws1",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Legacy WSv1 transport for the Bitfinex Node API",
   "engines": {
     "node": ">=22.0.0"
