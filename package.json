@@ -41,6 +41,6 @@
   "dependencies": {
     "bfx-api-node-util": "^2.0.1",
     "lodash": "^4.18.1",
-    "ws": "7.5.13"
+    "ws": "^7.5.14"
   }
 }
